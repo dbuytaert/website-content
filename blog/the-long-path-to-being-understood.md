@@ -7,12 +7,14 @@ author:
 date: '2016-06-21T13:29:19-04:00'
 license: 'https://creativecommons.org/licenses/by/4.0/'
 type: blog
+summary: 'Startups have to be comfortable being misunderstood while the world slowly catches up.'
 tags:
   - Drupal
   - Acquia
   - 'Open Source'
   - 'Startup lessons'
 published: true
+featured: false
 id: 3726
 ---
 
