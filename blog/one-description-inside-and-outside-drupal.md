@@ -53,13 +53,13 @@ A module maintainer exposes an operation once, and several kinds of software can
 
 <svg class="diagram" viewBox="0 0 640 344" font-size="13" text-anchor="middle" role="img" aria-label="Image.php describes a photo once in PHP attributes. Tool API generates JSON Schema from them, which AI assistants, front ends, workflow systems and Drupal components all use.">
   <style>
-  .diagram rect { fill: var(--background); stroke: var(--hair-strong); }
+  .diagram rect { fill: var(--background); stroke: var(--hairline-strong); }
   .diagram .source rect { fill: var(--tint); }
-  .diagram path { fill: none; stroke: var(--meta); }
-  .diagram marker path { fill: var(--meta); stroke: none; }
+  .diagram path { fill: none; stroke: var(--muted); }
+  .diagram marker path { fill: var(--muted); stroke: none; }
   .diagram text { fill: var(--ink); }
   .diagram .title { font-size: 16px; }
-  .diagram .examples { fill: var(--meta); font-size: 12px; }
+  .diagram .examples { fill: var(--muted); font-size: 12px; }
 </style>
   <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto">
   <path d="M0 0 10 5 0 10z"/>
