@@ -7,7 +7,7 @@ author:
 date: '2026-10-15T08:26:16-04:00'
 license: 'https://creativecommons.org/licenses/by/4.0/'
 type: blog
-summary: 'Every Drupal module should describe its data once, so AI assistants, front ends, workflow tools and other systems can use it. It could be a CCK and Views moment.'
+summary: 'Every Drupal module should describe its data and operations once, so AI assistants, front ends, workflow tools and other systems can use it. It could be a CCK and Views moment.'
 tags:
   - Drupal
   - 'Workflow orchestration'
