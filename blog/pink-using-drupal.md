@@ -26,4 +26,4 @@ Pink is using [Drupal](https://www.drupal.org) for [her official website](http:/
 
 Call me soft, but my favorite Pink song is "I have seen the rain", a song written by her father while he was stationed in Vietnam. You can watch the YouTube video below ...
 
-https://www.youtube.com/watch?v=mJrftgq6KKw
+https://www.youtube.com/watch?v=xAIz8x3-zxo

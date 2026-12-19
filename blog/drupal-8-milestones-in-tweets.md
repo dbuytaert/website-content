@@ -27,9 +27,6 @@ Building Drupal 8 with all of you has been a wild ride. I thought it would be fu
 </p>
 </blockquote>
 
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
-
 ## Here is how we opened the development branch for Drupal 8: live at Drupalcon!
 
 <blockquote class="twitter-tweet" lang="en">
@@ -37,9 +34,6 @@ Building Drupal 8 with all of you has been a wild ride. I thought it would be fu
   <p>– Sean Yo (@seanyo) <a href="https://twitter.com/seanyo/status/45928872134455296">March 10, 2011</a>
 </p>
 </blockquote>
-
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
 
 <blockquote class="twitter-tweet" lang="en">
   <p lang="en" dir="ltr">
@@ -52,9 +46,6 @@ Building Drupal 8 with all of you has been a wild ride. I thought it would be fu
 </p>
 </blockquote>
 
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
-
 ## Drupal 8's first beta showed the power of community
 
 <blockquote class="twitter-tweet" lang="en">
@@ -63,18 +54,12 @@ Building Drupal 8 with all of you has been a wild ride. I thought it would be fu
 </p>
 </blockquote>
 
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
-
 <blockquote class="twitter-tweet" lang="en">
   <p lang="en" dir="ltr">Congrats all on epic work on Drupal 8.0.0 beta1 <a href="https://t.co/fFpa2JZ2ZU">https://t.co/fFpa2JZ2ZU</a> :) Now go sleep or party as appropriate ;) <a href="https://twitter.com/hashtag/drupalhugs?src=hash">#drupalhugs</a>
 </p>
 <p>– Gábor Hojtsy (@gaborhojtsy) <a href="https://twitter.com/gaborhojtsy/status/517242829111058432">October 1, 2014</a>
 </p>
 </blockquote>
-
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
 
 ## We had issues ... but the queue steadily declined
 
@@ -84,18 +69,12 @@ Building Drupal 8 with all of you has been a wild ride. I thought it would be fu
 </p>
 </blockquote>
 
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
-
 <blockquote class="twitter-tweet" lang="en">
   <p lang="en" dir="ltr">Drupal 8.0.x-rc1 release window is today. Good sign of real stability is major issue count going down for 6+ weeks. <a href="http://t.co/5VnHGmL9zb">pic.twitter.com/5VnHGmL9zb</a>
 </p>
 <p>– catch (@catch56) <a href="https://twitter.com/catch56/status/651712858598830080">October 7, 2015</a>
 </p>
 </blockquote>
-
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
 
 ## We held sprints around the world: here are just a few
 
@@ -107,18 +86,12 @@ Building Drupal 8 with all of you has been a wild ride. I thought it would be fu
 </p>
 </blockquote>
 
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
-
 <blockquote class="twitter-tweet" lang="en">
   <p lang="en" dir="ltr">Working on D8 Criticals at the Ghent DA critical sprint, this is how the "My issues" page looks for me right now! <a href="http://t.co/y5SnavVtND">pic.twitter.com/y5SnavVtND</a>
 </p>
 <p>– Sascha Grossenbacher (@berdir) <a href="https://twitter.com/berdir/status/543827684913324032">December 13, 2014</a>
 </p>
 </blockquote>
-
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
 
 <blockquote class="twitter-tweet" lang="en">
   <p lang="en" dir="ltr">Yay for a crowded core office hours sprint! <a href="https://twitter.com/hashtag/drupalcon?src=hash">#drupalcon</a>
@@ -127,9 +100,6 @@ Building Drupal 8 with all of you has been a wild ride. I thought it would be fu
 <p>– Cameron Eagans (@cweagans) <a href="https://twitter.com/cweagans/status/183230133589655554">March 23, 2012</a>
 </p>
 </blockquote>
-
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
 
 ## And we created many game-changing features
 
@@ -142,17 +112,11 @@ Building Drupal 8 with all of you has been a wild ride. I thought it would be fu
 </p>
 </blockquote>
 
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
-
 <blockquote class="twitter-tweet" lang="en">
   <p lang="en" dir="ltr">And.... there we go! <a href="http://t.co/ed6XtMIs">http://t.co/ed6XtMIs</a> MOTHER BLEEPING VIEWS IN MOTHER BLEEPING CORE!</p>
   <p>– webchick (@webchick) <a href="https://twitter.com/webchick/status/260473133004378112">October 22, 2012</a>
 </p>
 </blockquote>
-
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
 
 <blockquote class="twitter-tweet" lang="en">
   <p lang="en" dir="ltr">Config entities dependencies in action! <a href="https://twitter.com/swentel">@swentel</a>
@@ -163,18 +127,12 @@ Building Drupal 8 with all of you has been a wild ride. I thought it would be fu
 </p>
 </blockquote>
 
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
-
 <blockquote class="twitter-tweet" lang="en">
   <p lang="en" dir="ltr">With Content + Config Translation in core D8 core is more translatable than D7 with all of contrib. <a href="https://twitter.com/hashtag/drupal?src=hash">#drupal</a>
 </p>
 <p>– Tobias Stöckler (@tstoeckler) <a href="https://twitter.com/tstoeckler/status/402410686359158784">November 18, 2013</a>
 </p>
 </blockquote>
-
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
 
 <blockquote class="twitter-tweet" lang="en">
   <p lang="en" dir="ltr">Amazing to see Drupal 8's multilingual capabilities explained on the multilingual release page (for example Farsi): <a href="https://t.co/9owVE3xABo">pic.twitter.com/9owVE3xABo</a>
@@ -183,9 +141,6 @@ Building Drupal 8 with all of you has been a wild ride. I thought it would be fu
 </p>
 </blockquote>
 
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
-
 ## The founder of PHP said: Drupal 8 + PHP7 = a lot of happy people
 
 <blockquote class="twitter-tweet" lang="en">
@@ -193,9 +148,6 @@ Building Drupal 8 with all of you has been a wild ride. I thought it would be fu
   <p>– Rasmus Lerdorf (@rasmus) <a href="https://twitter.com/rasmus/status/590322968141561857">April 21, 2015</a>
 </p>
 </blockquote>
-
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
 
 ## We reached the first release candidate and celebrated ... a little
 
@@ -207,9 +159,6 @@ Building Drupal 8 with all of you has been a wild ride. I thought it would be fu
 </p>
 </blockquote>
 
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
-
 <blockquote class="twitter-tweet" lang="en">
   <p lang="en" dir="ltr">Just LOOK at it.
   <a href="https://t.co/mIo4FSV2Z2">https://t.co/mIo4FSV2Z2</a>
@@ -219,18 +168,12 @@ Building Drupal 8 with all of you has been a wild ride. I thought it would be fu
 Download - Let's build something to celebrate! <a href="https://twitter.com/hashtag/drupal8rc?src=hash">#drupal8rc</a> <a href="https://twitter.com/hashtag/drupal?src=hash">#drupal</a></p>
 <p>– Manuel Garcia (@drupalero) <a href="https://twitter.com/drupalero/status/651891177776644096">October 7, 2015</a></p></blockquote>
 
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
-
 <blockquote class="twitter-tweet" lang="en">
   <p lang="en" dir="ltr">Kudos to the 3000+ contributors and to the entire Drupal community that helped make this happen. <a href="https://t.co/FtATRtSmCU">https://t.co/FtATRtSmCU</a>
 </p>
 <p>– Leslie Glynn (@leslieglynn) <a href="https://twitter.com/leslieglynn/status/651877904981225472">October 7, 2015</a>
 </p>
 </blockquote>
-
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
 
 ## And, just yesterday, we painted the world blue and celebrated Drupal 8 ... a lot!
 
@@ -243,18 +186,12 @@ Download - Let's build something to celebrate! <a href="https://twitter.com/hash
 </p>
 </blockquote>
 
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
-
 <blockquote class="twitter-tweet" lang="en">
   <p lang="en" dir="ltr">With over 200 new features &amp; improvements <a href="https://twitter.com/hashtag/Drupal8?src=hash">#Drupal8</a> is released! <a href="https://t.co/Py1t0fkkDA">https://t.co/Py1t0fkkDA</a> Thanks to all contributors! <a href="https://t.co/WivjQH4zeI">pic.twitter.com/WivjQH4zeI</a>
 </p>
 <p>– Drupal (@drupal) <a href="https://twitter.com/drupal/status/667351222135988226">November 19, 2015</a>
 </p>
 </blockquote>
-
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
 
 <blockquote class="twitter-tweet" lang="en">
   <p lang="en" dir="ltr">At the Amsterdam <a href="https://twitter.com/hashtag/Drupal8?src=hash">#Drupal8</a> release party!! <a href="https://twitter.com/hashtag/Celebr8D8?src=hash">#Celebr8D8</a>
@@ -264,9 +201,6 @@ Download - Let's build something to celebrate! <a href="https://twitter.com/hash
 </p>
 </blockquote>
 
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
-
 <blockquote class="twitter-tweet" lang="en">
   <p lang="en" dir="ltr">The Moment We've All Been Waiting For: Drupal 8 is Here! <a href="https://t.co/EQIs4uXwDU">https://t.co/EQIs4uXwDU</a>
   <a href="https://twitter.com/hashtag/Celebr8D8?src=hash">#Celebr8D8</a>! <a href="https://t.co/6mDwWv1cXn">pic.twitter.com/6mDwWv1cXn</a>
@@ -274,9 +208,6 @@ Download - Let's build something to celebrate! <a href="https://twitter.com/hash
 <p>– Duo (@DuoConsulting) <a href="https://twitter.com/DuoConsulting/status/667377571881984000">November 19, 2015</a>
 </p>
 </blockquote>
-
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
 
 <blockquote class="twitter-tweet" lang="en">
   <p lang="en" dir="ltr">
@@ -290,9 +221,6 @@ Download - Let's build something to celebrate! <a href="https://twitter.com/hash
 </p>
 </blockquote>
 
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
-
 <blockquote class="twitter-tweet" lang="en">
   <p lang="en" dir="ltr">From Peru we're celebrating the new era <a href="https://twitter.com/hashtag/Drupal?src=hash">#Drupal</a>
   <a href="https://twitter.com/hashtag/Drupal8?src=hash">#Drupal8</a>
@@ -304,17 +232,11 @@ Download - Let's build something to celebrate! <a href="https://twitter.com/hash
 </p>
 </blockquote>
 
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
-
 <blockquote class="twitter-tweet" lang="en">
   <p lang="en" dir="ltr">Happy <a href="https://twitter.com/hashtag/Drupal?src=hash">#Drupal</a> 8, everyone! I am so happy to know and work with all of you beautiful <a href="https://twitter.com/hashtag/opensource?src=hash">#opensource</a> people!</p>
   <p>– HornCologne (@HornCologne) <a href="https://twitter.com/HornCologne/status/667353114350067712">November 19, 2015</a>
 </p>
 </blockquote>
-
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
 
 <blockquote class="twitter-tweet" lang="en">
   <p lang="en" dir="ltr">Karma party in <a href="https://twitter.com/hashtag/drupal?src=hash">#drupal</a>-contribute <a href="https://twitter.com/hashtag/Celebr8D8?src=hash">#Celebr8D8</a>
@@ -324,18 +246,12 @@ Download - Let's build something to celebrate! <a href="https://twitter.com/hash
 </p>
 </blockquote>
 
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
-
 <blockquote class="twitter-tweet" lang="en">
   <p lang="en" dir="ltr">We're literally printing money here. <a href="https://twitter.com/Dries">@Dries</a> Dollars by <a href="https://twitter.com/LeakyTweety">@LeakyTweety</a> for <a href="https://twitter.com/hashtag/Celebr8D8?src=hash">#Celebr8D8</a> Manchester <a href="https://t.co/8f4rfRNmhK">pic.twitter.com/8f4rfRNmhK</a>
 </p>
 <p>– Paul Johnson (@pdjohnson) <a href="https://twitter.com/pdjohnson/status/667300393920036864">November 19, 2015</a>
 </p>
 </blockquote>
-
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
 
 <blockquote class="twitter-tweet" lang="en">
   <p lang="en" dir="ltr">Acquia and downtown Boston are ready to celebrate Drupal 8! <a href="https://twitter.com/hashtag/Celebr8D8?src=hash">#Celebr8D8</a>
@@ -345,9 +261,6 @@ Download - Let's build something to celebrate! <a href="https://twitter.com/hash
 </p>
 </blockquote>
 
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>
-
 <blockquote class="twitter-tweet" lang="en">
   <p lang="en" dir="ltr">
   <a href="https://twitter.com/hashtag/drupal8?src=hash">#drupal8</a> is (finally) available! Bye bye Drupal 6 and thank you for all these years... <a href="https://t.co/XUL9hkjj3n">pic.twitter.com/XUL9hkjj3n</a>
@@ -355,6 +268,3 @@ Download - Let's build something to celebrate! <a href="https://twitter.com/hash
   <p>– Peter Decuyper (@sgrame) <a href="https://twitter.com/sgrame/status/668734007153172480">November 23, 2015</a>
 </p>
 </blockquote>
-
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8">
-</script>

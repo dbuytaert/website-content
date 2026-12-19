@@ -18,5 +18,3 @@ id: 668
 # Drupal song in India
 
 At Drupal Camp India almost 200 joined in to sing the Drupal song. *(Hat tip: [Jeff Robbins](https://www.jjeff.com/))*
-
-https://www.youtube.com/watch?v=-jubiv7QUco
